@@ -16,7 +16,7 @@ export default function LogoIntro() {
   useEffect(() => {
     const timer = window.setTimeout(() => {
       setVisible(false);
-    }, 2400);
+    }, 1450);
 
     const replayHandler = () => {
       setRunKey((k) => k + 1);
