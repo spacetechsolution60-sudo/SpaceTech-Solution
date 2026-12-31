@@ -1371,6 +1371,24 @@ html[data-theme='light'] .field textarea {
   box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.18);
 }
 
+/* Fix harsh white browser autofill background in dark mode */
+.field input:-webkit-autofill,
+.field input:-webkit-autofill:hover,
+.field input:-webkit-autofill:focus,
+.field textarea:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #120c22 inset !important;
+  -webkit-text-fill-color: #f6f3ff !important;
+  caret-color: #f6f3ff !important;
+  border-color: rgba(168, 85, 247, 0.35) !important;
+}
+
+html[data-theme='light'] .field input:-webkit-autofill,
+html[data-theme='light'] .field input:-webkit-autofill:hover,
+html[data-theme='light'] .field input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  -webkit-text-fill-color: #120922 !important;
+}
+
 .form-success-box {
   padding: 20px;
   border-radius: 14px;

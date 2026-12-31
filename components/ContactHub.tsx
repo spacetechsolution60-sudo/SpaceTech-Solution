@@ -15,13 +15,13 @@ import { services, site } from '@/lib/site';
 
 const budgets = ['Under ₹15K', '₹15K – ₹30K', '₹30K – ₹60K', '₹60K+', "Let's discuss"];
 
-// Contact Us form ONLY EmailJS target configuration
+// Contact Us form ONLY EmailJS configuration (all 3 IDs are public browser keys by EmailJS design)
 const EMAILJS_SERVICE_ID =
   process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || 'service_1qwc97e';
 const EMAILJS_TEMPLATE_ID =
-  process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || '';
+  process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || 'template_rmeo1k9';
 const EMAILJS_PUBLIC_KEY =
-  process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || '';
+  process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || '7PdN2fxagoU1c75VH';
 const CONTACT_RECEIVER_EMAIL =
   process.env.NEXT_PUBLIC_CONTACT_RECEIVER_EMAIL || 'spacetechsolution60@gmail.com';
 
