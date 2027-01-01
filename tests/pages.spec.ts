@@ -35,9 +35,9 @@ test.describe('Core Pages & Navigation (ST-001 to ST-010, ST-022)', () => {
     await expect(page.locator('.og-svc-card')).toHaveCount(7);
   });
 
-  test('ST-004 Portfolio displays 21 live sites and both GSC reports', async ({ page }) => {
+  test('ST-004 Portfolio displays 22 live sites and both GSC reports', async ({ page }) => {
     await page.goto('/portfolio');
-    await expect(page.locator('.recent-work-card')).toHaveCount(21);
+    await expect(page.locator('.recent-work-card')).toHaveCount(22);
     await expect(page.getByText('33.9K Clicks')).toBeVisible();
     await expect(page.getByText('9.16K Clicks')).toBeVisible();
     await expect(page.getByText('Just Bake')).toHaveCount(0);

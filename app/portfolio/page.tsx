@@ -33,7 +33,7 @@ export default function PortfolioPage() {
             digital marketing campaigns built by Bangalore&apos;s trusted software agency.
           </p>
           <div className="hero-chip-row">
-            <span className="hero-chip">21 LIVE WEBSITES</span>
+            <span className="hero-chip">22 LIVE WEBSITES</span>
             <span className="hero-chip">5 MOBILE APPS</span>
             <span className="hero-chip">3.55M+ IMPRESSIONS</span>
             <span className="hero-chip">SEO &amp; GOOGLE ADS</span>
@@ -147,6 +147,48 @@ export default function PortfolioPage() {
                   style={{ width: '100%', height: 'auto', display: 'block' }}
                 />
               </div>
+            </div>
+          </div>
+
+          {/* BMK Travels 2-Month Google Ads Proof Card */}
+          <div className="seo-chart-card" style={{ marginTop: 22 }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14, flexWrap: 'wrap', gap: 10 }}>
+              <div>
+                <span className="eyebrow">Google Ads · 2-Month Campaign Result</span>
+                <h3 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: 20, margin: '5px 0 0' }}>
+                  BMK Travels — 774 Clicks · 17.9K Impressions · Enquiries Generated
+                </h3>
+              </div>
+              <span className="svc-metric-pill">Avg. CPC ₹31.63 · Spend ₹24.5K</span>
+            </div>
+            <div className="seo-grid" style={{ marginBottom: 16 }}>
+              <div className="seo-stat-card">
+                <span className="eyebrow">Clicks</span>
+                <b>774</b>
+                <small>High-intent travel leads</small>
+              </div>
+              <div className="seo-stat-card">
+                <span className="eyebrow">Impressions</span>
+                <b>17.9K</b>
+                <small>2-month search reach</small>
+              </div>
+              <div className="seo-stat-card">
+                <span className="eyebrow">Avg. CPC</span>
+                <b>₹31.63</b>
+                <small>Optimized bidding</small>
+              </div>
+              <div className="seo-stat-card">
+                <span className="eyebrow">Total Spend</span>
+                <b>₹24.5K</b>
+                <small>Oct 2026 – Jan 2027</small>
+              </div>
+            </div>
+            <div style={{ borderRadius: 12, overflow: 'hidden', border: '1px solid var(--line-soft)', background: '#fff' }}>
+              <img
+                src="/seo/bmk-google-ads.png"
+                alt="BMK Travels Google Ads 2-month performance showing 774 clicks, 17.9K impressions, ₹31.63 avg CPC and ₹24.5K cost"
+                style={{ width: '100%', height: 'auto', display: 'block' }}
+              />
             </div>
           </div>
 

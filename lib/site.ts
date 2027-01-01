@@ -325,6 +325,16 @@ export const projects: ProjectItem[] = [
   },
   {
     no: '07',
+    name: 'BMK Outstation',
+    category: 'Travel',
+    url: 'https://bmkoutstation.in/',
+    image: '/work/bmkoutstation.jpg',
+    tagline: 'Outstation bus, tempo traveller & group trip booking platform from Bengaluru.',
+    palette: ['#dc2626', '#1e1b4b'],
+    tags: ['Round & one-way', 'Group trips', 'Instant quote']
+  },
+  {
+    no: '08',
     name: 'Abhiram CCTV Service',
     category: 'Security Services',
     url: 'https://abhiramcctvservice.in/',
@@ -334,7 +344,7 @@ export const projects: ProjectItem[] = [
     tags: ['Service packages', 'Quote requests', 'Local SEO']
   },
   {
-    no: '08',
+    no: '09',
     name: 'Airavataa Solutions',
     category: 'Travel',
     url: 'https://airavataa.com/',
@@ -344,7 +354,7 @@ export const projects: ProjectItem[] = [
     tags: ['Corporate fleet', 'Clean UI', 'Fast load']
   },
   {
-    no: '09',
+    no: '10',
     name: 'Digitech Shop',
     category: 'E-commerce',
     url: 'https://digitechshop.co.in/',
@@ -354,7 +364,7 @@ export const projects: ProjectItem[] = [
     tags: ['Online store', 'Cart & checkout', 'Wallet coins']
   },
   {
-    no: '10',
+    no: '11',
     name: 'Property Legal',
     category: 'Legal Services',
     url: 'https://propertylegal.net/',
@@ -364,7 +374,7 @@ export const projects: ProjectItem[] = [
     tags: ['Legal portal', 'WhatsApp assist', 'Trust UI']
   },
   {
-    no: '11',
+    no: '12',
     name: 'Bushman Meat',
     category: 'Food & Retail',
     url: 'https://bushmanmeat.com/',
@@ -374,7 +384,7 @@ export const projects: ProjectItem[] = [
     tags: ['D2C store', 'Fresh catalog', 'WhatsApp orders']
   },
   {
-    no: '12',
+    no: '13',
     name: 'Sri Rajamatha Enterprises',
     category: 'Business',
     url: 'https://srirajamathaenterprises.in/',
@@ -384,7 +394,7 @@ export const projects: ProjectItem[] = [
     tags: ['B2B site', 'Service showcase', 'Lead capture']
   },
   {
-    no: '13',
+    no: '14',
     name: 'Automata Research Laboratory',
     category: 'Education',
     url: 'https://automataresearchlaboratory.com/',
@@ -394,7 +404,7 @@ export const projects: ProjectItem[] = [
     tags: ['AI training', 'Course flow', 'Dark modern UI']
   },
   {
-    no: '14',
+    no: '15',
     name: 'Magic Moment Decor Studio',
     category: 'Events & Decor',
     url: 'https://magicmomentdecorstudio.in/',
@@ -404,7 +414,7 @@ export const projects: ProjectItem[] = [
     tags: ['Decor gallery', 'Custom plans', 'Mobile friendly']
   },
   {
-    no: '15',
+    no: '16',
     name: 'VRP Used Cars',
     category: 'Automotive',
     url: 'https://vrpusedcars.in/',
@@ -414,7 +424,7 @@ export const projects: ProjectItem[] = [
     tags: ['Car listings', 'Exchange flow', 'Instant call']
   },
   {
-    no: '16',
+    no: '17',
     name: 'BMK Tours & Travels',
     category: 'Travel',
     url: 'https://bmktravels.in/',
@@ -424,7 +434,7 @@ export const projects: ProjectItem[] = [
     tags: ['Bus & fleet', 'Tour packages', 'WhatsApp chat']
   },
   {
-    no: '17',
+    no: '18',
     name: 'Book My Route',
     category: 'Travel',
     url: 'https://www.bookmyroute.in/',
@@ -433,10 +443,10 @@ export const projects: ProjectItem[] = [
     palette: ['#0369a1', '#0f172a'],
     tags: ['All-India trips', 'Quotations', 'AI & WhatsApp']
   },
-  { no: '18', name: 'Bright Travel Mate', category: 'Travel', url: 'https://brighttravelmate.in/', image: '/work/brighttravelmate.jpg', tagline: 'Responsive travel agency website with tempo traveller quotes & WhatsApp booking.', palette: ['#059669', '#0f172a'], tags: ['Travel portal', 'WhatsApp quote', '5★ Google'] },
-  { no: '19', name: 'Vikram Tours & Travels', category: 'Travel', url: 'https://vttravels.in/', image: '/work/vttravels.jpg', tagline: 'Clean mobile-friendly booking portal for local, airport & outstation rides.', palette: ['#2563eb', '#0f172a'], tags: ['Airport & cabs', 'Fleet showcase', 'Fast booking'] },
-  { no: '20', name: 'Fresko Choice', category: 'Food & Retail', url: 'https://freskochoice.in/', image: '/work/freskochoice.jpg', tagline: 'Fresh chicken & meat e-commerce storefront designed for quick doorstep delivery.', palette: ['#dc2626', '#2a0a0a'], tags: ['E-commerce', 'Fresh packs', 'Mobile cart'] },
-  { no: '21', name: 'Budget Space Interiors', category: 'Interior Design', url: 'https://budgetspaceinteriors.com/', image: '/work/budgetspaceinteriors.jpg', tagline: 'End-to-end home interior studio showcase featuring modular kitchens & wardrobes.', palette: ['#d97706', '#1c140d'], tags: ['Home interiors', 'Project gallery', 'Consultation'] }
+  { no: '19', name: 'Bright Travel Mate', category: 'Travel', url: 'https://brighttravelmate.in/', image: '/work/brighttravelmate.jpg', tagline: 'Responsive travel agency website with tempo traveller quotes & WhatsApp booking.', palette: ['#059669', '#0f172a'], tags: ['Travel portal', 'WhatsApp quote', '5★ Google'] },
+  { no: '20', name: 'Vikram Tours & Travels', category: 'Travel', url: 'https://vttravels.in/', image: '/work/vttravels.jpg', tagline: 'Clean mobile-friendly booking portal for local, airport & outstation rides.', palette: ['#2563eb', '#0f172a'], tags: ['Airport & cabs', 'Fleet showcase', 'Fast booking'] },
+  { no: '21', name: 'Fresko Choice', category: 'Food & Retail', url: 'https://freskochoice.in/', image: '/work/freskochoice.jpg', tagline: 'Fresh chicken & meat e-commerce storefront designed for quick doorstep delivery.', palette: ['#dc2626', '#2a0a0a'], tags: ['E-commerce', 'Fresh packs', 'Mobile cart'] },
+  { no: '22', name: 'Budget Space Interiors', category: 'Interior Design', url: 'https://budgetspaceinteriors.com/', image: '/work/budgetspaceinteriors.jpg', tagline: 'End-to-end home interior studio showcase featuring modular kitchens & wardrobes.', palette: ['#d97706', '#1c140d'], tags: ['Home interiors', 'Project gallery', 'Consultation'] }
 ];
 
 export const appProjects = [
