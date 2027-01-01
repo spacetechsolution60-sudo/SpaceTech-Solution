@@ -3874,3 +3874,26 @@ html, body {
   .pkg-tab-switch { width: 100%; }
   .pkg-tab-btn { flex: 1; justify-content: center; padding: 10px 12px; font-size: 12px; }
 }
+
+.pkg-reveal-fill {
+  display: flex;
+  height: 100%;
+}
+
+.pkg-reveal-fill > .pkg-card {
+  width: 100%;
+}
+
+.pkg-jump-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.pkg-jump-chip:hover {
+  border-color: #a855f7;
+  background: rgba(147, 51, 234, 0.2);
+  transform: translateY(-2px);
+}
