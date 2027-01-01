@@ -2,19 +2,20 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Check } from 'lucide-react';
 import { pricingPlans } from '@/lib/site';
-import PricingEstimator from '@/components/PricingEstimator';
+import PackageTabs from '@/components/PackageTabs';
 import FaqAccordion from '@/components/FaqAccordion';
 import Reveal from '@/components/Reveal';
 
 export const metadata: Metadata = {
-  title: 'Website & E-commerce Pricing in Bangalore (From ₹15,000)',
+  title: 'Website, Digital Marketing & App Pricing in Bangalore',
   description:
-    'Transparent website, e-commerce, CRM, mobile app & SEO pricing from Bangalore’s #1 software agency. Pay advance only after approving your working demo.',
+    'Transparent pricing in Bengaluru: Business Websites from ₹15,000, Digital Marketing & SEO from ₹5,000/mo (posters, videos & blogs), Android/E-commerce App + Website ₹50,000, and iOS + Android ₹1,00,000.',
   keywords: [
     'website development cost Bangalore',
-    'ecommerce website price Bengaluru',
-    'affordable web design agency Bangalore',
-    'mobile app cost Bangalore'
+    'digital marketing packages Bangalore 5000',
+    'SEO and social media pricing Bengaluru',
+    'ecommerce app and website cost 50000',
+    'Android and iOS app cost India 1 lakh'
   ],
   alternates: { canonical: '/pricing' }
 };
@@ -26,22 +27,32 @@ export default function PricingPage() {
         <div className="wrap">
           <span className="eyebrow">Pricing / 03</span>
           <h1>
-            Choose how you want to <span className="accent-text">build.</span>
+            Choose how you want to <span className="accent-text">build &amp; grow.</span>
           </h1>
           <p>
-            Transparent pricing with zero hidden surprises. See the working demo
-            before you pay the advance.
+            Transparent pricing for Websites, Digital Marketing &amp; SEO retainers,
+            and Android / iOS Mobile Applications — with our Demo-First guarantee.
           </p>
           <div className="hero-chip-row">
-            <span className="hero-chip">DEMO FIRST</span>
-            <span className="hero-chip">TRANSPARENT PRICING</span>
-            <span className="hero-chip">FULL OWNERSHIP</span>
+            <span className="hero-chip">WEBSITES FROM ₹15,000</span>
+            <span className="hero-chip">MARKETING FROM ₹5,000/MO</span>
+            <span className="hero-chip">APPS FROM ₹50,000</span>
           </div>
         </div>
       </section>
 
       <section className="section">
         <div className="wrap">
+          <div className="section-header">
+            <div>
+              <span className="eyebrow">Website Packages</span>
+              <h2>
+                Launch your <span className="accent-text">website</span> fast
+              </h2>
+            </div>
+            <p>Pay the advance only after reviewing and approving your working demo.</p>
+          </div>
+
           <div className="pricing-grid-og">
             {pricingPlans.map((plan, idx) => (
               <Reveal key={plan.name} delay={idx * 0.06}>
@@ -86,41 +97,8 @@ export default function PricingPage() {
             ))}
           </div>
 
-          <PricingEstimator />
-
-          <div className="founders-grid" style={{ marginTop: 40, gridTemplateColumns: 'repeat(2, 1fr)' }}>
-            <div className="founder-card-og">
-              <span className="eyebrow">Application Development</span>
-              <h3 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: 24, margin: '12px 0 8px' }}>
-                Mobile apps built for growth.
-              </h3>
-              <p style={{ fontSize: 13.5, color: 'var(--muted)', lineHeight: 1.7 }}>
-                Android, iOS and cross-platform apps with real-time admin dashboards.
-              </p>
-              <b style={{ display: 'block', fontSize: 22, color: 'var(--purple-light)', margin: '16px 0' }}>
-                Starting from ₹45,000
-              </b>
-              <Link href="/contact?service=Application+Development" className="btn btn-ghost btn-sm">
-                Discuss app <ArrowRight size={14} />
-              </Link>
-            </div>
-
-            <div className="founder-card-og">
-              <span className="eyebrow">SEO &amp; Digital Growth</span>
-              <h3 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: 24, margin: '12px 0 8px' }}>
-                Turn search rankings into leads.
-              </h3>
-              <p style={{ fontSize: 13.5, color: 'var(--muted)', lineHeight: 1.7 }}>
-                Technical SEO, local rankings, keyword strategy and transparent monthly reports.
-              </p>
-              <b style={{ display: 'block', fontSize: 22, color: 'var(--purple-light)', margin: '16px 0' }}>
-                Starting from ₹25,000 / month
-              </b>
-              <Link href="/contact?service=SEO+Services" className="btn btn-ghost btn-sm">
-                Discuss SEO <ArrowRight size={14} />
-              </Link>
-            </div>
-          </div>
+          {/* Unique Animated Digital Marketing & App Development Package Switcher */}
+          <PackageTabs />
         </div>
       </section>
 

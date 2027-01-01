@@ -11,8 +11,8 @@ function answerQuestion(raw: string): BotReply {
 
   if (/(price|pricing|cost|rate|budget|charge|how much|₹|plan|package)/.test(q)) {
     return {
-      text: 'Our transparent starting plans:\n• Basic Business Website: ₹15,000 (5 pages, domain, hosting, SSL, 5 emails)\n• e-Commerce Standard: ₹25,000 (was ₹30,000 — up to 15 pages, 100 products, payment & shipping)\n• Customized Website / CRM: Custom quote\n• Mobile Apps: Starting ₹45,000\n• SEO & Growth: Starting ₹25,000/month\n\nPlus our Demo-First guarantee: pay advance only after approving the demo!',
-      link: { label: 'View Pricing & Estimator', href: '/pricing' }
+      text: 'Our transparent plans:\n• Business Website: ₹15,000\n• e-Commerce Website: ₹25,000 (was ₹30,000)\n• Digital Marketing & SEO:\n  - Basic: ₹5,000/mo (12 posters, 8 videos, 5 blogs)\n  - Mid: ₹7,000/mo (20 posters, 12 videos, 15 blogs)\n  - Pro Daily: ₹10,000/mo (30 posters, 15 videos, 30 blogs + SEO)\n• App Development:\n  - E-commerce App + Website Bundle: ₹50,000\n  - Android App (base): ₹50,000\n  - iOS & Android Both: ₹1,00,000',
+      link: { label: 'View All Pricing Packages', href: '/pricing' }
     };
   }
 
